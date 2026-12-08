@@ -1,4 +1,4 @@
-# Track 1 · Remote-ARS
+# RemoteAIUC 2027 · Track 1 · Remote-ARS
 
 Audio referring segmentation takes a remote-sensing image and a spoken description and predicts a binary mask for the referred object. The baseline uses an EUPE ConvNeXt-B image backbone and frozen HuBERT. In the default protocol, a fixed 25% of the samples in each split use the provided noisy WAV. The others use their clean WAV.
 
@@ -16,7 +16,7 @@ python -m pip install -r Remote-ARS/requirements.txt "huggingface_hub>=0.34"
 ## Dataset and pretrained encoders
 
 ```bash
-hf download RSAIUChallenge/RSAIU2027 --repo-type dataset --include "Remote-ARS/**" --local-dir data
+hf download RemoteAIUC/RemoteAIUC2027 --repo-type dataset --include "Remote-ARS/**" --local-dir data
 ```
 
 Download the pretrained encoders for training from scratch.
@@ -61,7 +61,7 @@ From the repository root, download the released checkpoint and HuBERT configurat
 
 ```bash
 mkdir -p assets/checkpoints
-curl -fL https://www.modelscope.cn/models/JuneJayZ/RSAIU2027/resolve/master/remote-ars.pt \
+curl -fL https://www.modelscope.cn/models/JuneJayZ/RemoteAIUC2027/resolve/master/remote-ars.pt \
   -o assets/checkpoints/remote-ars.pt
 hf download facebook/hubert-base-ls960 config.json preprocessor_config.json --local-dir assets/hubert-base
 ```

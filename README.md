@@ -2,7 +2,7 @@
 
 Baseline code for the ICME 2027 Remote Sensing Audio-Image Understanding Challenge (RemoteAIUC). Each track includes its training configuration, a training entry point, and a checkpoint evaluation entry point.
 
-[Challenge website](https://remote-audio.github.io/RSAIU-Challenge/) · [Dataset repository](https://huggingface.co/datasets/RSAIUChallenge/RSAIU2027) · [ModelScope checkpoints](https://www.modelscope.cn/models/JuneJayZ/RSAIU2027/files)
+[Challenge website](https://remote-audio.github.io/RemoteAIUC2027/) · [Dataset repository](https://huggingface.co/datasets/RemoteAIUC/RemoteAIUC2027) · [ModelScope checkpoints](https://www.modelscope.cn/models/JuneJayZ/RemoteAIUC2027/files)
 
 ## Tracks
 
@@ -15,10 +15,10 @@ Baseline code for the ICME 2027 Remote Sensing Audio-Image Understanding Challen
 
 | Track | Checkpoint | Default evaluation path |
 | --- | --- | --- |
-| Remote-ARS | [remote-ars.pt](https://www.modelscope.cn/models/JuneJayZ/RSAIU2027/resolve/master/remote-ars.pt) | `assets/checkpoints/remote-ars.pt` |
-| Remote-AIR | [remote-air.pt](https://www.modelscope.cn/models/JuneJayZ/RSAIU2027/resolve/master/remote-air.pt) | `assets/checkpoints/remote-air.pt` |
+| Remote-ARS | [remote-ars.pt](https://www.modelscope.cn/models/JuneJayZ/RemoteAIUC2027/resolve/master/remote-ars.pt) | `assets/checkpoints/remote-ars.pt` |
+| Remote-AIR | [remote-air.pt](https://www.modelscope.cn/models/JuneJayZ/RemoteAIUC2027/resolve/master/remote-air.pt) | `assets/checkpoints/remote-air.pt` |
 
-[SHA-256 checksums](https://www.modelscope.cn/models/JuneJayZ/RSAIU2027/resolve/master/SHA256SUMS)
+[SHA-256 checksums](https://www.modelscope.cn/models/JuneJayZ/RemoteAIUC2027/resolve/master/SHA256SUMS)
 
 ## Getting started
 

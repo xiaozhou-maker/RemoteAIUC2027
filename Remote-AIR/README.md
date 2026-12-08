@@ -1,4 +1,4 @@
-# Track 2 · Remote-AIR
+# RemoteAIUC 2027 · Track 2 · Remote-AIR
 
 Remote-AIR benchmarks spoken audio to remote-sensing image retrieval and the reverse direction. The baseline extracts frozen RemoteCLIP ViT-B/32 and HuBERT features and learns an audio projection with a bidirectional contrastive loss. The training commands below use clean WAVs. The released checkpoint was trained with a fixed 50% noisy selection and validated with a fixed 25% noisy selection.
 
@@ -15,10 +15,10 @@ python -m pip install -r Remote-AIR/requirements.txt "huggingface_hub>=0.34" zst
 
 ## Dataset and pretrained encoders
 
-Once the Remote-AIR dataset is available in the [shared dataset repository](https://huggingface.co/datasets/RSAIUChallenge/RSAIU2027), download and extract both splits. If you already have the extracted dataset, place it in `data/Remote-AIR/` or set `image_root`, `audio_root`, and `manifest` in `configs/baseline.json`. Relative config paths are resolved from `Remote-AIR/`.
+Once the Remote-AIR dataset is available in the [shared dataset repository](https://huggingface.co/datasets/RemoteAIUC/RemoteAIUC2027), download and extract both splits. If you already have the extracted dataset, place it in `data/Remote-AIR/` or set `image_root`, `audio_root`, and `manifest` in `configs/baseline.json`. Relative config paths are resolved from `Remote-AIR/`.
 
 ```bash
-hf download RSAIUChallenge/RSAIU2027 --repo-type dataset --include "Remote-AIR/**" --local-dir data
+hf download RemoteAIUC/RemoteAIUC2027 --repo-type dataset --include "Remote-AIR/**" --local-dir data
 (cd data/Remote-AIR && python extract.py --output .)
 ```
 
@@ -58,7 +58,7 @@ From the repository root, download the released checkpoint and HuBERT configurat
 
 ```bash
 mkdir -p assets/checkpoints
-curl -fL https://www.modelscope.cn/models/JuneJayZ/RSAIU2027/resolve/master/remote-air.pt \
+curl -fL https://www.modelscope.cn/models/JuneJayZ/RemoteAIUC2027/resolve/master/remote-air.pt \
   -o assets/checkpoints/remote-air.pt
 hf download facebook/hubert-base-ls960 config.json --local-dir assets/hubert-base
 ```
